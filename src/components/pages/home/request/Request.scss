@@ -1,0 +1,109 @@
+#request {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .request {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    h1 {
+      font-weight: 800;
+      font-size: 46px;
+      line-height: 150%;
+    }
+    p {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 160%;
+    }
+    button {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 150%;
+      color: white;
+      padding: 10px 30px;
+      border-radius: 100px;
+      background: #f4683f;
+    }
+  }
+  .div {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.326);
+    backdrop-filter: blur(7px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &--block {
+      border-radius: 20px;
+      width: 500px;
+      height: 550px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      color: white;
+      background: #000;
+      h1 {
+        font-size: 25px;
+        color: white;
+      }
+      &__input {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        width: 80%;
+        h2 {
+          color: red;
+          font-size: 24px;
+          font-weight: 200;
+        }
+        input {
+          width: 400px;
+          height: 40px;
+          background: none;
+          border: 2px solid red;
+          color: red;
+          padding-left: 15px;
+          font-size: 18px;
+          font-weight: 300;
+          outline: none;
+          border-radius: 7px;
+          &::placeholder {
+            color: red;
+          }
+        }
+        textarea {
+          padding: 10px 0 0 10px;
+          border-radius: 7px;
+          border: 2px solid red;
+          outline: none;
+          color: red;
+          height: 80px;
+          width: 400px;
+          backdrop-filter: blur(4px);
+          background: rgba(102, 49, 49, 0.622);
+          &::placeholder {
+            color: red;
+          }
+        }
+      }
+      button {
+        backdrop-filter: blur(4px);
+        background: red;
+        width: 140px;
+        border-radius: 7px;
+        height: 40px;
+        color: white;
+        cursor: pointer;
+        font-size: 24px;
+      }
+    }
+  }
+}

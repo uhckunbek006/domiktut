@@ -1,0 +1,93 @@
+#header {
+  padding: 25px 0;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 99;
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    &--logo {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      img {
+        width: 50%;
+      }
+      button {
+        background: #f4683f;
+        color: white;
+        font-size: 19px;
+        padding: 5px 20px;
+        border-radius: 50px;
+      }
+    }
+    &--nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      a {
+        font-weight: 600;
+        color: black;
+        font-size: 18px;
+      }
+    }
+    &--contact {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      a {
+        cursor: pointer;
+      }
+      > :first-child {
+        color: #f4683f;
+        font-size: 25px;
+        cursor: pointer;
+      }
+      > :nth-child(2) {
+        color: black;
+        font-size: 25px;
+      }
+      > :nth-child(3) {
+        color: black;
+        font-size: 25px;
+      }
+      > :last-child {
+        color: black;
+        font-size: 19px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+      }
+    }
+    &--block {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      right: 0px;
+      top: 70px;
+      gap: 10px;
+      &__modal {
+        border-radius: 10px;
+        backdrop-filter: blur(4px);
+        background: #2e040449;
+        width: 300px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        flex-direction: column;
+        img {
+          margin-top: 20px;
+          width: 60%;
+          height: 60%;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+}
